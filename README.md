@@ -87,4 +87,4 @@ See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for the complete mapping.
 ## aidd
 
 aidd is a local control panel for AI coding work. It plans, runs, audits, and reviews delegated
-work from your own machine: [github.com/NomadicDaddy/aidd](https://github.com/NomadicDaddy/aidd).
+work from your own machine: [beazley.org/projects/aidd](https://beazley.org/projects/aidd/).
