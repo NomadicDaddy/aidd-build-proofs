@@ -27,6 +27,13 @@ The exact AIDD revision used for each launch was not captured. The source export
 Passed after a clean frozen-lockfile install: typecheck, lint, production build, format check, and
 all ten scenarios completed successfully.
 
+## Running the snapshot
+
+The snapshot's lockfile resolves Vite 8.1.3, which is affected by a remote code execution flaw in
+the Vite development server. Its `dev` script listens only on the local machine, so don't start it
+with `--host`. Read [Running a source snapshot](../../SECURITY.md#running-a-source-snapshot) before
+you run it.
+
 ## Evidence
 
 - [Original spec](spec.md)

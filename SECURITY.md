@@ -15,17 +15,20 @@ immutable; corrections to prose or evidence metadata will be documented in the r
 ## Running a source snapshot
 
 The source snapshots pin the dependency versions they were built with, and they are not updated.
-Three of them pin a Vite release affected by
+Four of them carry a Vite release affected by
 [GHSA-p4f5-76q4-ffq7](https://github.com/advisories/GHSA-p4f5-76q4-ffq7), a remote code execution
-flaw in Vite's development server, and their `dev` scripts start that server with `--host`, which
-exposes it to the network:
+flaw in Vite's development server. Three of their `dev` scripts start that server with `--host`,
+which exposes it to the network. The fourth listens only on the local machine unless it is started
+with `--host`:
 
-| Proof                                                                                   | Pinned Vite |
-| --------------------------------------------------------------------------------------- | ----------- |
-| [A: fresh Habit Tracker](proofs/a-fresh-habit-tracker/README.md)                        | 8.1.2       |
-| [C: Spernakit SMB Infrastructure Dashboard](proofs/c-spernakit-smb-dashboard/README.md) | 8.1.2       |
-| [G: agent-driven MarginMinder](proofs/g-agent-driven-marginminder/README.md)            | 8.0.16      |
+| Proof                                                                                   | Vite   | `dev` uses `--host` |
+| --------------------------------------------------------------------------------------- | ------ | ------------------- |
+| [A: fresh Habit Tracker](proofs/a-fresh-habit-tracker/README.md)                        | 8.1.2  | yes                 |
+| [B: third-party-template Kanban Board](proofs/b-template-kanban-board/README.md)        | 8.1.3  | no                  |
+| [C: Spernakit SMB Infrastructure Dashboard](proofs/c-spernakit-smb-dashboard/README.md) | 8.1.2  | yes                 |
+| [G: agent-driven MarginMinder](proofs/g-agent-driven-marginminder/README.md)            | 8.0.16 | yes                 |
 
-To run one of them, copy the snapshot out of this repository, then raise Vite to a release the
-advisory lists as fixed, or remove `--host` from the `dev` script, before you start it. The
-snapshots in this repository stay as they were built, so they keep matching their recorded hashes.
+To run one of them, copy the snapshot out of this repository. Then raise Vite to a release the
+advisory lists as fixed, or start it without `--host`, removing it from the `dev` script where it
+is there. The snapshots in this repository stay as they were built, so they keep matching their
+recorded hashes.
