@@ -29,6 +29,12 @@ Failed after a clean root install. The committed root manifest does not declare 
 backend/frontend workspaces, so lint reports unresolved frontend dependency types. The archival
 source remains unchanged; this does not rewrite the recorded campaign pass.
 
+## Running the snapshot
+
+The snapshot pins Vite 8.1.2, which is affected by a remote code execution flaw in the Vite
+development server, and its `dev` script starts that server with `--host`. Read
+[Running a source snapshot](../../SECURITY.md#running-a-source-snapshot) before you run it.
+
 ## Evidence
 
 - [Original spec](spec.md)

@@ -31,6 +31,12 @@ Passed `bun run smoke:qc` after a clean frozen-lockfile install. The drift step 
 because the external Spernakit checkout is not part of this archive. Default config generation also
 reported one expected placeholder-secret warning.
 
+## Running the snapshot
+
+The snapshot pins Vite 8.1.2, which is affected by a remote code execution flaw in the Vite
+development server, and its `dev` script starts that server with `--host`. Read
+[Running a source snapshot](../../SECURITY.md#running-a-source-snapshot) before you run it.
+
 ## Evidence
 
 - [Original spec](spec.md)

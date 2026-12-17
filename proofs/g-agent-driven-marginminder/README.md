@@ -27,6 +27,12 @@ the primary product-build runs used Codex with `gpt-5.5`.
 The public source is the committed `HEAD` snapshot. Later uncommitted maintenance changes in the
 private raw archive are deliberately excluded.
 
+## Running the snapshot
+
+The snapshot pins Vite 8.0.16, which is affected by a remote code execution flaw in the Vite
+development server, and its `dev` script starts that server with `--host`. Read
+[Running a source snapshot](../../SECURITY.md#running-a-source-snapshot) before you run it.
+
 ## Evidence
 
 - [Original spec](spec.md)
